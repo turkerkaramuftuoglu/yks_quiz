@@ -1,0 +1,27 @@
+name: yks_quiz
+description: YKS sınavına hazırlık - Quiz ve Flashcard uygulaması
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1       # State management
+  shared_preferences: ^2.3.4     # Lokal veri kaydetme
+  google_mobile_ads: ^5.3.0      # AdMob reklamları
+  flip_card: ^0.7.0              # Flashcard animasyonu
+  percent_indicator: ^4.2.3      # İlerleme çubukları
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
